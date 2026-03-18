@@ -1,3 +1,15 @@
+> ## Fork Changes
+>
+> This fork adds two major features to Flipping Utilities:
+>
+> **SQLite Storage** — Trade data is stored in `~/.runelite/flipping/flipping.db` using WAL-mode SQLite instead of per-account JSON files. Each trade is saved instantly — no more full-file rewrites that risk data loss on crash. Automatic one-time migration from JSON on first run.
+>
+> **GE History Import** — One-click sync reads trade history directly from RuneLite's ConfigManager (requires OSRS login), or manually import JSON exported from [runelite.net/account/grand-exchange](https://runelite.net/account/grand-exchange). Smart deduplication prevents double-importing.
+>
+> See [flipping-utilities-testing](https://github.com/Reggie-Reuss/flipping-utilities-testing) for test results and bugs found during development.
+
+---
+
 # Flipping Utilities plugin for RuneLite
 Flipping Utilities is a Runelite plugin that aids over 50,000 players in making investing more profitable and enjoyable.
 It calculates your profits in real time, keeps a richly detailed log of your trading activity, lets you quickly input
